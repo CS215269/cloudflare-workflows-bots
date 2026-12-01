@@ -30,10 +30,14 @@ class_name = "WeatherReportWorkflow"
 # ---------------------------------------------------------------------------
 [vars]
 TIMEZONE = "Asia/Shanghai"
-CITY_ID = "101010100"      # 和风天气 LocationID（城市）
-CITY_NAME = "北京"
-LAT = "39.9042"
-LON = "116.4074"
+# 武汉市江岸区（工作地）。LocationID 来自官方 China-City-List v202506200：
+#   101200107 = 江岸 (30.5949, 114.3030)   101200106 = 东西湖 (30.6225, 114.1425)
+# 家在东侧、距上班地约 8 km，两点同属一个天气网格，用一个基准点即可；
+# 若要改成住处，把 CITY_ID 换成 101200106 并同步 LAT/LON。
+CITY_ID = "101200107"
+CITY_NAME = "武汉·江岸"
+LAT = "30.5949"
+LON = "114.3030"
 # 可选：数据源开关，"1" 开启
 ENABLE_QWEATHER = "1"
 ENABLE_OPEN_METEO = "1"

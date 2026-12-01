@@ -81,7 +81,8 @@ npx wrangler secret put QWEATHER_HOST         # 你的专属 API Host，如 abcx
 npx wrangler secret put QWEATHER_DEV_ID       # 可选：开发者ID（Q 开头 10 位）-> JWT payload.iss
 
 # 3) 按需调整城市与开关（wrangler.toml 的 [vars]）
-#    CITY_ID=101010100  CITY_NAME=北京  LAT=39.9042  LON=116.4074
+#    CITY_ID=101200107  CITY_NAME=武汉·江岸  LAT=30.5949  LON=114.3030
+#    武汉其余区：东西湖=101200106、江汉=101200108、硚口=101200109、汉阳=101200110、武昌=101200111
 #    ENABLE_QWEATHER=1  ENABLE_OPEN_METEO=1  ENABLE_WTTR=0
 
 # 4) 部署
